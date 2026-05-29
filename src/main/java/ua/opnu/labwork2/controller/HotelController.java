@@ -25,6 +25,7 @@ import java.util.List;
 @RequestMapping("/hotels")
 @RequiredArgsConstructor
 @Tag(name = "Управління готелями", description = "API для операцій з готелями та їхніми даними")
+public class HotelController {
 
     private final HotelService hotelService;
 

@@ -25,6 +25,7 @@ import java.util.List;
 @RequestMapping("/guests")
 @RequiredArgsConstructor
 @Tag(name = "Управління гостями", description = "API для операцій з гостями та їхніми даними")
+public class GuestController {
 
     private final GuestService guestService;
 
